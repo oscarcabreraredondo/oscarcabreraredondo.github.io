@@ -1,0 +1,30 @@
+# ============================================================
+# .gitignore — portfolio estático (HTML/CSS/JS)
+# ============================================================
+
+# --- Basura del sistema operativo ---
+.DS_Store           # macOS
+.DS_Store?
+._*                 # macOS metadata
+.Spotlight-V100
+.Trashes
+Thumbs.db           # Windows (miniaturas)
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Editores / IDE ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# --- Logs y archivos temporales ---
+*.log
+*.tmp
+*.bak
