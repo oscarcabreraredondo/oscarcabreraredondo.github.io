@@ -829,6 +829,16 @@ main {
   line-height: 1.6;
 }
 
+.timeline-item .timeline-logo {
+  position: absolute;
+  top: 0px;
+  left: -80px;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
 
 /**
  * skills 

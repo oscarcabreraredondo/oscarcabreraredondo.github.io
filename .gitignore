@@ -28,3 +28,7 @@ $RECYCLE.BIN/
 *.log
 *.tmp
 *.bak
+
+
+# --- Table files ---
+assets/images/table_background.svg
